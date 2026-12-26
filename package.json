@@ -1,0 +1,1 @@
+{"description":"Fast, dependency-free helpers to turn LLM text into validated JSON objects.","engines":{"node":">=18"},"exports":{".":"./src/index.js"},"keywords":["ai","llm","json","validation","prompt","nodejs"],"license":"MIT","main":"src/index.js","name":"typechat-fast","scripts":{"example":"node examples/basic.js","test":"node --test"},"type":"commonjs","version":"1.0.0"}
